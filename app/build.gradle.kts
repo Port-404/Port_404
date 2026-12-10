@@ -18,7 +18,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "app.buddy.assistant"
+        applicationId = "app.port404.assistant"
         minSdk = 30
         targetSdk = 36
         versionCode = appVersionCode
