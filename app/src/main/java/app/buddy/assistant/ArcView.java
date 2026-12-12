@@ -41,7 +41,7 @@ final class ArcView extends View {
     private float clock, flash;
     private float debtA, debtB, debtReach, debtArc;
 
-    private static final int CYAN = 0xFF7DF9FF, BLUE = 0xFF4F8BFF, VIOLET = 0xFFB07CFF;
+    private static final int CYAN = 0xFFFF2438, BLUE = 0xFFFF2438, VIOLET = 0xFFFF2438;
 
     ArcView(Context c) {
         super(c);
@@ -259,7 +259,7 @@ final class ArcView extends View {
 
     private void glow(Canvas c, float x, float y, float radius, float strength) {
         fill.setShader(new RadialGradient(x, y, radius,
-                new int[]{withAlpha(0xFFD8F7FF, (int) (150 * strength)), withAlpha(BLUE, (int) (80 * strength)),
+                new int[]{withAlpha(0xFFFFD6DB, (int) (150 * strength)), withAlpha(BLUE, (int) (80 * strength)),
                         withAlpha(VIOLET, (int) (30 * strength)), 0},
                 new float[]{0f, 0.35f, 0.7f, 1f}, Shader.TileMode.CLAMP));
         c.drawCircle(x, y, radius, fill);
