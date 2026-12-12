@@ -74,7 +74,7 @@ final class Theme {
                     set(0xFF000000, 0xFF151413, 0xFF262420, 0xFF1C1B19, 0xFF000000);
                     break;
                 default: // warm, the original tone
-                    set(0xFF121110, 0xFF1D1B19, 0xFF2A2724, 0xFF24221F, 0xFF0F0E0D);
+                    set(0xFF000000, 0xFF151413, 0xFF262420, 0xFF1C1B19, 0xFF000000);
             }
             Ui.TEXT = 0xFFF3EFE8;
             Ui.TEXT2 = 0xFFC9C3B9;
