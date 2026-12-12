@@ -8,7 +8,7 @@
 
 # Port_404
 
-> Port_404 is a personal version based on [Buddy](https://github.com/ghorbelhamdi/buddy-android) by ghorbelhamdi, licensed under Apache-2.0.
+> Port_404 is a personal version based on [Buddy](https://github.com/port-404/Port_404) by ghorbelhamdi, licensed under Apache-2.0.
 **A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android phone.**
 
 Type or say what you want, like "reply to Sam that I'm running late" or "add a Switch 2 to my Amazon cart". Port_404 reads the screen, taps and types to get it done, and asks you before anything is sent, posted, bought or deleted.
@@ -80,7 +80,7 @@ Port_404 is a normal Android app with an accessibility service, the kind of perm
 
 You need a 64-bit Android 11+ phone, plus a Claude, ChatGPT or Google account for those agents (Grok: a Google or X account; Copilot: a GitHub account; Pi: any plan or API key it supports). OpenCode's free models need no account.
 
-1. **Install Port_404:** [download buddy.apk](https://github.com/ghorbelhamdi/buddy-android/releases/latest/download/buddy.apk) and open it, or get it from [F-Droid](https://f-droid.org/packages/app.buddy.assistant/). The APK updates itself; on F-Droid each version arrives a few days later, and F-Droid updates it for you. Both are the same app with the same signature, so you can switch between them without reinstalling. Port_404 also installs the apps it builds for you. (Google Play turned Port_404 down for production: its policy doesn't allow apps that use accessibility to carry out tasks.)
+1. **Install Port_404:** [download buddy.apk](https://github.com/port-404/Port_404/releases/latest/download/buddy.apk) and open it, or get it from [F-Droid](https://f-droid.org/packages/app.buddy.assistant/). The APK updates itself; on F-Droid each version arrives a few days later, and F-Droid updates it for you. Both are the same app with the same signature, so you can switch between them without reinstalling. Port_404 also installs the apps it builds for you. (Google Play turned Port_404 down for production: its policy doesn't allow apps that use accessibility to carry out tasks.)
 2. **Follow the setup guide** that opens on first launch: pick your agent, turn on the accessibility service, install and sign in, and try a first task.
 
 **Install blocked or "Restricted setting"?** See [Setup in detail](docs/GUIDE.md#setup-in-detail).
@@ -134,7 +134,7 @@ Bug reports, ideas, translation fixes and code are welcome: see [CONTRIBUTING.md
 ## For developers
 
 ```
-git clone --recurse-submodules https://github.com/ghorbelhamdi/buddy-android.git
+git clone --recurse-submodules https://github.com/port-404/Port_404.git
 ./gradlew assembleRelease     # Android Studio / Gradle
 ./build.sh                    # on the phone in Termux, no Gradle → build/buddy-release.apk
 ```
