@@ -1730,7 +1730,7 @@ final class Ui {
         return d;
     }
 
-    static final String PRIVACY_URL = "https://github.com/ghorbelhamdi/buddy-android/blob/main/docs/PRIVACY.md";
+    static final String PRIVACY_URL = "https://github.com/Port-404/Port_404/blob/main/docs/PRIVACY.md";
 
     /**
      * Opens Android's accessibility settings, after the user has agreed to what Buddy's accessibility service does
