@@ -33,8 +33,8 @@ final class Team {
     private static final long WAIT_MS = 8 * 60_000;
 
     /** The members' colours, by Member.color: on a dark ground, and on a light one. The leader's is the accent. */
-    private static final int[] DARK = {0xFF6FA8FF, 0xFF5CC08A, 0xFFB48CFF, 0xFFE8C15A, 0xFFF08DB5, 0xFF5FD0D0};
-    private static final int[] LIGHT = {0xFF2563C9, 0xFF1E7F4E, 0xFF7445C7, 0xFF8A6A00, 0xFFB93A76, 0xFF0F7C7C};
+    private static final int[] DARK = {0xFF6FA8FF, 0xFFE0152F, 0xFFB48CFF, 0xFFE8C15A, 0xFFF08DB5, 0xFF5FD0D0};
+    private static final int[] LIGHT = {0xFF2563C9, 0xFFE0152F, 0xFF7445C7, 0xFF8A6A00, 0xFFB93A76, 0xFF0F7C7C};
 
     static final class Member {
         String id, name, agent, model, goal;
