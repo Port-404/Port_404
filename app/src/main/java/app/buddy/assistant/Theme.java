@@ -79,7 +79,7 @@ final class Theme {
             Ui.TEXT = 0xFFF3EFE8;
             Ui.TEXT2 = 0xFFC9C3B9;
             Ui.MUTED = 0xFFA39D93;
-            Ui.OK = 0xFF5CC08A;
+            Ui.OK = 0xFFE0152F;
             Ui.ERR = 0xFFF0A090;
             Ui.USER = blend(accent, Ui.BG, 0.32f);
         } else {
@@ -88,7 +88,7 @@ final class Theme {
             Ui.TEXT = 0xFF1F1B17;
             Ui.TEXT2 = 0xFF4A443D;
             Ui.MUTED = 0xFF6B635A;
-            Ui.OK = 0xFF2F9E66;
+            Ui.OK = 0xFFE0152F;
             Ui.ERR = 0xFFC5483A;
             Ui.USER = blend(accent, Ui.CARD, 0.22f);
         }
