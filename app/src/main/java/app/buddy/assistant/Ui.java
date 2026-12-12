@@ -32,7 +32,7 @@ final class Ui {
     // Palette: filled by Theme.load() from the appearance settings (dark/light, accent, surface).
     static int BG = 0xFF121110, CARD = 0xFF1D1B19, CARD2 = 0xFF2A2724, TEXT = 0xFFF3EFE8, MUTED = 0xFFA39D93,
             TEXT2 = 0xFFC9C3B9,       // secondary text: previews, body copy under titles
-            ACCENT = 0xFFD97757, OK = 0xFF5CC08A, USER = 0xFF4A3A2E, ERR = 0xFFE58A7A,
+            ACCENT = 0xFFD97757, OK = 0xFFE0152F, USER = 0xFF4A3A2E, ERR = 0xFFE58A7A,
             ON_ACCENT = 0xFF1A1714,   // text on ACCENT
             ACCENT_TEXT = 0xFFD97757, // accent used as text on BG/CARD (darker in light mode)
             NAV = 0xFF24221F,         // the floating bottom nav pill
@@ -374,7 +374,7 @@ final class Ui {
         if ("vibe".equals(backend)) return DARK ? 0xFFFF9D66 : 0xFFB8470A;
         if ("muse".equals(backend)) return DARK ? 0xFF8DB8FF : 0xFF1F5FD1;
         if ("codex".equals(backend)) return DARK ? 0xFF9DB3FF : 0xFF3C5FCC;
-        if ("opencode".equals(backend)) return DARK ? 0xFF7FD6A7 : 0xFF23855A;
+        if ("opencode".equals(backend)) return DARK ? 0xFFE0152F : 0xFFE0152F;
         if ("agy".equals(backend)) return DARK ? 0xFFBFA9FF : 0xFF6A4FD0;
         if ("grok".equals(backend)) return DARK ? 0xFFD7D3CC : 0xFF5A554E;
         if ("copilot".equals(backend)) return DARK ? 0xFF6FD3D9 : 0xFF0F7C84;
