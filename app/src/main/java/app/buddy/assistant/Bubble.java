@@ -260,7 +260,7 @@ final class Bubble implements ChatHub.Listener {
         bubbleFrame.addView(column);
 
         badge = new TextView(svc);
-        badge.setBackground(circle(0xFF34C17B, 0xFFFFF8F1, 2));
+        badge.setBackground(circle(0xFFE0152F, 0xFFFFF8F1, 2));
         badge.setVisibility(View.GONE);
         FrameLayout.LayoutParams blp = new FrameLayout.LayoutParams(dp(14), dp(14), Gravity.TOP | Gravity.END);
         bubbleFrame.addView(badge, blp);
@@ -1306,9 +1306,9 @@ final class Bubble implements ChatHub.Listener {
         d.setShape(GradientDrawable.OVAL);
         d.setGradientType(GradientDrawable.RADIAL_GRADIENT);
         d.setGradientRadius(dp(hot ? 34 : 32));
-        d.setColors(hot ? new int[]{0xFFFFFFFF, 0xFFBDF4FF, 0xFF4F8BFF}
-                : new int[]{0xFF0B1424, 0xFF13284A, 0xFF2F7DD1});
-        d.setStroke(dp(hot ? 2 : 1), hot ? 0xFFE8FBFF : 0xCC7DF9FF);
+        d.setColors(hot ? new int[]{0xFFFFFFFF, 0xFFFFC2CA, 0xFFFF2438}
+                : new int[]{0xFF1A0508, 0xFF3A0A12, 0xFFFF2438});
+        d.setStroke(dp(hot ? 2 : 1), hot ? 0xFFE8FBFF : 0xCCFF2438);
         return d;
     }
 
@@ -1377,7 +1377,7 @@ final class Bubble implements ChatHub.Listener {
             dismissCircle.animate().scaleX(over ? 1.28f : 1f).scaleY(over ? 1.28f : 1f)
                     .setInterpolator(new OvershootInterpolator(3f)).setDuration(220).start();
             dismissCircle.setBackground(electrode(over));
-            dismissCircle.setColorFilter(over ? 0xFF16305C : 0xFFFFFFFF); // dark ✕ on white-blue, light ✕ on the electrode
+            dismissCircle.setColorFilter(over ? 0xFF5A0A16 : 0xFFFFFFFF); // dark ✕ on white-blue, light ✕ on the electrode
             showFace(over ? R.drawable.bubble_face_brace : R.drawable.bubble_face_fired);
             if (over) vibrate(15);
         }
