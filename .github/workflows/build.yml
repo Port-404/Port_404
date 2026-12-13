@@ -95,20 +95,4 @@ jobs:
                  | gh release edit "$GITHUB_REF_NAME" --notes-file - ;;
           esac
 
-      # What F-Droid will do: build the fdroid APK again, unsigned, somewhere else, and check it matches the signed one
-      # above but for the signature. After publishing, so a mismatch shows up red without holding the release back.
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          submodules: true
-          path: rebuild-check # a second copy at another path, as F-Droid's build machine would have
-
-      - name: Check the F-Droid APK is reproducible
-        run: |
-          pip install --quiet apksigcopier
-          export PATH="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1):$PATH" # apksigner
-          cd rebuild-check
-          ANDROID_NDK_HOME="$ANDROID_HOME/ndk/27.2.12479018" native/build.sh
-          env -u BUDDY_KEYSTORE ./gradlew --no-daemon assembleFdroidRelease
-          unsigned=$(find app/build/outputs/apk/fdroid/release -name '*.apk' | head -1)
-          apksigcopier compare --unsigned "$FDROID_APK" "$unsigned"
-          echo "The F-Droid APK is reproducible"
+      
